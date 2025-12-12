@@ -1,0 +1,651 @@
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:x="urn:schemas-microsoft-com:office:excel"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+  <meta charset="UTF-8">
+  <xml>
+    <x:ExcelWorkbook>
+      <x:ExcelWorksheets>
+        <x:ExcelWorksheet>
+          <x:Name>Menu Principal</x:Name>
+          <x:WorksheetOptions>
+            <x:DisplayGridlines/>
+          </x:WorksheetOptions>
+        </x:ExcelWorksheet>
+        <x:ExcelWorksheet>
+          <x:Name>Dados Pessoais</x:Name>
+        </x:ExcelWorksheet>
+        <x:ExcelWorksheet>
+          <x:Name>Rendimentos</x:Name>
+        </x:ExcelWorksheet>
+        <x:ExcelWorksheet>
+          <x:Name>Despesas Dedutíveis</x:Name>
+        </x:ExcelWorksheet>
+        <x:ExcelWorksheet>
+          <x:Name>Bens e Direitos</x:Name>
+        </x:ExcelWorksheet>
+        <x:ExcelWorksheet>
+          <x:Name>Dívidas</x:Name>
+        </x:ExcelWorksheet>
+        <x:ExcelWorksheet>
+          <x:Name>Dependentes</x:Name>
+        </x:ExcelWorksheet>
+        <x:ExcelWorksheet>
+          <x:Name>Resumo</x:Name>
+        </x:ExcelWorksheet>
+      </x:ExcelWorksheets>
+    </x:ExcelWorkbook>
+  </xml>
+</head>
+<body>
+
+<!-- MENU PRINCIPAL -->
+<table border="1">
+  <tr>
+    <td colspan="6" style="background-color:#1e3a8a;color:white;font-size:20px;font-weight:bold;text-align:center;padding:15px;">
+      ORGANIZADOR DE IMPOSTO DE RENDA 2025
+    </td>
+  </tr>
+  <tr><td colspan="6" style="height:20px;"></td></tr>
+  <tr>
+    <td colspan="6" style="background-color:#3b82f6;color:white;font-size:14px;font-weight:bold;padding:10px;">
+      📋 MENU DE NAVEGAÇÃO
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;padding:8px;width:200px;">1. Dados Pessoais</td>
+    <td style="padding:8px;">Informações cadastrais do declarante</td>
+    <td style="background-color:#dcfce7;text-align:center;">✓</td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;padding:8px;">2. Rendimentos</td>
+    <td style="padding:8px;">Salários, pró-labore, aluguéis, etc.</td>
+    <td style="background-color:#fef3c7;text-align:center;">⚠</td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;padding:8px;">3. Despesas Dedutíveis</td>
+    <td style="padding:8px;">Educação, saúde, previdência</td>
+    <td style="background-color:#fef3c7;text-align:center;">⚠</td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;padding:8px;">4. Bens e Direitos</td>
+    <td style="padding:8px;">Imóveis, veículos, investimentos</td>
+    <td style="background-color:#fee2e2;text-align:center;">✗</td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;padding:8px;">5. Dívidas e Ônus</td>
+    <td style="padding:8px;">Financiamentos, empréstimos</td>
+    <td style="background-color:#fee2e2;text-align:center;">✗</td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;padding:8px;">6. Dependentes</td>
+    <td style="padding:8px;">Filhos, cônjuge, pais</td>
+    <td style="background-color:#dcfce7;text-align:center;">✓</td>
+  </tr>
+  <tr><td colspan="6" style="height:20px;"></td></tr>
+  <tr>
+    <td colspan="6" style="background-color:#fef3c7;padding:10px;border:2px solid #f59e0b;">
+      <b>💡 INSTRUÇÕES:</b> Preencha cada aba conforme as orientações. Use as listas suspensas quando disponíveis. Os campos obrigatórios estão marcados com *.
+    </td>
+  </tr>
+</table>
+
+<!-- DADOS PESSOAIS -->
+<br/><br/>
+<table border="1">
+  <tr>
+    <td colspan="4" style="background-color:#1e3a8a;color:white;font-size:16px;font-weight:bold;padding:10px;">
+      📝 DADOS PESSOAIS DO DECLARANTE
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:200px;">Campo</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:300px;">Informação</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:100px;">Obrigatório</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;">Observações</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">Nome Completo *</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;text-align:center;">Sim</td>
+    <td style="padding:5px;">Conforme documento</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">CPF *</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;text-align:center;">Sim</td>
+    <td style="padding:5px;">Formato: 000.000.000-00</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">Data de Nascimento *</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;text-align:center;">Sim</td>
+    <td style="padding:5px;">DD/MM/AAAA</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">Título de Eleitor</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:center;">Não</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">Endereço Completo *</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;text-align:center;">Sim</td>
+    <td style="padding:5px;">Rua, número, complemento</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">CEP *</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;text-align:center;">Sim</td>
+    <td style="padding:5px;">00000-000</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">Cidade *</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;text-align:center;">Sim</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">Estado *</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;text-align:center;">Sim</td>
+    <td style="padding:5px;">Sigla (TO, SP, RJ...)</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">Telefone</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:center;">Não</td>
+    <td style="padding:5px;">(00) 00000-0000</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">Email</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:center;">Não</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;">Ocupação Principal *</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;text-align:center;">Sim</td>
+    <td style="padding:5px;"></td>
+  </tr>
+</table>
+
+<!-- RENDIMENTOS -->
+<br/><br/>
+<table border="1">
+  <tr>
+    <td colspan="7" style="background-color:#1e3a8a;color:white;font-size:16px;font-weight:bold;padding:10px;">
+      💰 RENDIMENTOS TRIBUTÁVEIS
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:50px;">Item</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:150px;">Tipo de Rendimento</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:200px;">Fonte Pagadora</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">CNPJ/CPF</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">Valor Total</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">IR Retido</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;">Observações</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">1</td>
+    <td style="padding:5px;background-color:#fffbeb;">Salário/Pró-labore</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;background-color:#fffbeb;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">2</td>
+    <td style="padding:5px;">Aluguéis Recebidos</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">3</td>
+    <td style="padding:5px;">Aposentadoria/Pensão</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">4</td>
+    <td style="padding:5px;">Trabalho Autônomo</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">5</td>
+    <td style="padding:5px;">Outros</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td colspan="4" style="background-color:#3b82f6;color:white;font-weight:bold;padding:8px;text-align:right;">TOTAL:</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:5px;text-align:right;">R$ 0,00</td>
+    <td></td>
+  </tr>
+</table>
+
+<!-- DESPESAS DEDUTÍVEIS -->
+<br/><br/>
+<table border="1">
+  <tr>
+    <td colspan="6" style="background-color:#1e3a8a;color:white;font-size:16px;font-weight:bold;padding:10px;">
+      🏥 DESPESAS DEDUTÍVEIS
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:50px;">Item</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:150px;">Tipo de Despesa</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:200px;">Beneficiário</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">CPF Beneficiário</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">Valor Pago</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;">Observações</td>
+  </tr>
+  <tr>
+    <td colspan="6" style="background-color:#f3f4f6;font-weight:bold;padding:5px;">DESPESAS MÉDICAS</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">1</td>
+    <td style="padding:5px;background-color:#fffbeb;">Médicos/Dentistas</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;">Sem limite de dedução</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">2</td>
+    <td style="padding:5px;">Plano de Saúde</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;">Sem limite de dedução</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">3</td>
+    <td style="padding:5px;">Exames/Internações</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;">Sem limite de dedução</td>
+  </tr>
+  <tr>
+    <td colspan="6" style="background-color:#f3f4f6;font-weight:bold;padding:5px;">DESPESAS COM EDUCAÇÃO</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">4</td>
+    <td style="padding:5px;background-color:#fffbeb;">Educação Infantil</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;">Limite: R$ 3.561,50/pessoa</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">5</td>
+    <td style="padding:5px;">Ensino Fundamental/Médio</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;">Limite: R$ 3.561,50/pessoa</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">6</td>
+    <td style="padding:5px;">Ensino Superior</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;">Limite: R$ 3.561,50/pessoa</td>
+  </tr>
+  <tr>
+    <td colspan="6" style="background-color:#f3f4f6;font-weight:bold;padding:5px;">PREVIDÊNCIA</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">7</td>
+    <td style="padding:5px;background-color:#fffbeb;">INSS</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;">Sem limite</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">8</td>
+    <td style="padding:5px;">Previdência Privada (PGBL)</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;">Limite: 12% renda bruta</td>
+  </tr>
+  <tr>
+    <td colspan="4" style="background-color:#3b82f6;color:white;font-weight:bold;padding:8px;text-align:right;">TOTAL DESPESAS:</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:5px;text-align:right;">R$ 0,00</td>
+    <td></td>
+  </tr>
+</table>
+
+<!-- BENS E DIREITOS -->
+<br/><br/>
+<table border="1">
+  <tr>
+    <td colspan="7" style="background-color:#1e3a8a;color:white;font-size:16px;font-weight:bold;padding:10px;">
+      🏠 BENS E DIREITOS
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:50px;">Código</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:150px;">Tipo de Bem</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;">Descrição/Localização</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">Saldo 31/12/2024</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">Saldo 31/12/2025</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:100px;">% Propriedade</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;">Observações</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">11</td>
+    <td style="padding:5px;background-color:#fffbeb;">Apartamento</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;background-color:#fffbeb;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:center;">100%</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">12</td>
+    <td style="padding:5px;">Casa</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:center;">100%</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">21</td>
+    <td style="padding:5px;">Veículo Automotor</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:center;">100%</td>
+    <td style="padding:5px;">Marca/Modelo/Ano</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">41</td>
+    <td style="padding:5px;">Conta Corrente</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:center;">100%</td>
+    <td style="padding:5px;">Banco/Agência/Conta</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">45</td>
+    <td style="padding:5px;">Poupança</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:center;">100%</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">71</td>
+    <td style="padding:5px;">Fundo de Investimento</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:center;">100%</td>
+    <td style="padding:5px;">CNPJ do Fundo</td>
+  </tr>
+  <tr>
+    <td colspan="3" style="background-color:#3b82f6;color:white;font-weight:bold;padding:8px;text-align:right;">TOTAL BENS:</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:5px;text-align:right;">R$ 0,00</td>
+    <td colspan="2"></td>
+  </tr>
+</table>
+
+<!-- DÍVIDAS -->
+<br/><br/>
+<table border="1">
+  <tr>
+    <td colspan="6" style="background-color:#1e3a8a;color:white;font-size:16px;font-weight:bold;padding:10px;">
+      💳 DÍVIDAS E ÔNUS REAIS
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:50px;">Código</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:200px;">Tipo de Dívida</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;">Credor (Nome/CNPJ)</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">Saldo 31/12/2024</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">Saldo 31/12/2025</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;">Observações</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">11</td>
+    <td style="padding:5px;background-color:#fffbeb;">Financiamento Imobiliário</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;background-color:#fffbeb;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">12</td>
+    <td style="padding:5px;">Financiamento Veículo</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">13</td>
+    <td style="padding:5px;">Empréstimo Bancário</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">14</td>
+    <td style="padding:5px;">Cartão de Crédito</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;">Apenas saldo parcelado</td>
+  </tr>
+  <tr>
+    <td colspan="3" style="background-color:#3b82f6;color:white;font-weight:bold;padding:8px;text-align:right;">TOTAL DÍVIDAS:</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:5px;text-align:right;">R$ 0,00</td>
+    <td></td>
+  </tr>
+</table>
+
+<!-- DEPENDENTES -->
+<br/><br/>
+<table border="1">
+  <tr>
+    <td colspan="6" style="background-color:#1e3a8a;color:white;font-size:16px;font-weight:bold;padding:10px;">
+      👨‍👩‍👧‍👦 DEPENDENTES
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:50px;">Item</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:200px;">Nome Completo</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">CPF</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:100px;">Data Nasc.</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:120px;">Grau Parentesco</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;">Observações</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">1</td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;"></td>
+    <td style="padding:5px;background-color:#fffbeb;">Filho(a)</td>
+    <td style="padding:5px;">Dedução: R$ 2.275,08/ano</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">2</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;">Cônjuge</td>
+    <td style="padding:5px;">Dedução: R$ 2.275,08/ano</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">3</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;text-align:center;">4</td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td colspan="6" style="background-color:#fef3c7;padding:8px;font-size:12px;">
+      <b>Tipos de parentesco:</b> Filho(a), Cônjuge, Enteado(a), Menor pobre, Pais/Avós, Irmãos/Netos/Bisnetos
+    </td>
+  </tr>
+</table>
+
+<!-- RESUMO -->
+<br/><br/>
+<table border="1">
+  <tr>
+    <td colspan="3" style="background-color:#1e3a8a;color:white;font-size:16px;font-weight:bold;padding:10px;">
+      📊 RESUMO DA DECLARAÇÃO
+    </td>
+  </tr>
+  <tr>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:300px;">Item</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;width:150px;text-align:center;">Valor</td>
+    <td style="background-color:#dbeafe;font-weight:bold;padding:8px;">Status</td>
+  </tr>
+  <tr>
+    <td style="padding:8px;font-weight:bold;background-color:#f3f4f6;">RENDIMENTOS</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;">Total de Rendimentos Tributáveis</td>
+    <td style="padding:5px;text-align:right;background-color:#fffbeb;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;">IR Retido na Fonte</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:8px;font-weight:bold;background-color:#f3f4f6;">DEDUÇÕES</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;">Despesas Médicas</td>
+    <td style="padding:5px;text-align:right;background-color:#fffbeb;">R$ 0,00</td>
+    <td style="padding:5px;font-size:11px;">Sem limite</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;">Despesas com Educação</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;font-size:11px;">Limite por pessoa</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;">Contribuição Previdenciária</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;font-size:11px;">Sem limite (oficial)</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;">Dependentes (quantidade: 0)</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td style="padding:5px;font-size:11px;">R$ 2.275,08 cada</td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;font-weight:bold;">Total de Deduções</td>
+    <td style="padding:5px;text-align:right;font-weight:bold;background-color:#dbeafe;">R$ 0,00</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="padding:8px;font-weight:bold;background-color:#f3f4f6;">PATRIMÔNIO</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;">Total de Bens e Direitos</td>
+    <td style="padding:5px;text-align:right;background-color:#fffbeb;">R$ 0,00</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;">Total de Dívidas</td>
+    <td style="padding:5px;text-align:right;">R$ 0,00</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td style="padding:5px;padding-left:20px;font-weight:bold;">Patrimônio Líquido</td>
+    <td style="padding:5px;text-align:right;font-weight:bold;background-color:#dbeafe;">R$ 0,00</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="3" style="height:10px;"></td>
+  </tr>
+  <tr>
+    <td style="padding:8px;font-weight:bold;background-color:#3b82f6;color:white;">Base de Cálculo Estimada</td>
+    <td style="padding:8px;text-align:right;font-weight:bold;background-color:#3b82f6;color:white;">R$ 0,00</td>
+    <td style="background-color:#3b82f6;"></td>
+  </tr>
+  <tr>
+    <td colspan="3" style="background-color:#fef3c7;padding:10px;font-size:12px;">
+      <b>⚠ ATENÇÃO:</b> Este é apenas um resumo estimado. Os valores devem ser confirmados com um contador ou através do programa oficial da Receita Federal.
+    </td>
+  </tr>
+</table>
+
+<br/><br/>
+<table border="1">
+  <tr>
+    <td colspan="2" style="background-color:#10b981;color:white;font-size:14px;font-weight:bold;padding:10px;">
+      🔗 LINKS ÚTEIS
+    </td>
+  </tr>
+  <tr>
+    <td style="padding:8px;width:250px;font-weight:bold;">Receita Federal - IRPF</td>
+    <td style="padding:8px;">https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda</td>
+  </tr>
+  <tr>
+    <td style="padding:8px;font-weight:bold;">Download Programa IRPF</td>
+    <td style="padding:8px;">https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/download/pgd/dirpf</td>
+  </tr>
+  <tr>
+    <td style="padding:8px;font-weight:bold;">Tabela Progressiva IR</td>
+    <td style="padding:8px;">https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/tributos/irpf-imposto-de-renda-pessoa-fisica</td>
+  </tr>
+  <tr>
+    <td style="padding:8px;font-weight:bold;">Consulta CPF</td>
+    <td style="padding:8px;">https://servicos.receita.fazenda.gov.br/</td>
+  </tr>
+</table>
+
+</body>
+</html>
